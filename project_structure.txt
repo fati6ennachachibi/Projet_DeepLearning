@@ -1,0 +1,38 @@
+PROJET_DEEPLEARNING
+├── data
+│   ├── breast_cancer.csv
+│   └── digits.csv
+├── notebooks
+│   └── projet_mlp_breast_cancer.ipynb
+├── results
+│   ├── mlp
+│   │   ├── courbe_accuracy.png
+│   │   ├── courbe_loss.png
+│   │   ├── matrice_confusion.png
+│   │   ├── metrics.txt
+│   │   └── mlp_breast_cancer_model.pth
+│   ├── cnn
+│   │   ├── cnn_courbe_accuracy.png
+│   │   ├── cnn_courbe_loss.png
+│   │   ├── cnn_matrice_confusion.png
+│   │   ├── metrics_cnn.txt
+│   │   └── cnn_digits_model.pth
+│   ├── rnn
+│   │   ├── rnn_courbe_accuracy.png
+│   │   ├── rnn_courbe_loss.png
+│   │   ├── rnn_matrice_confusion.png
+│   │   ├── metrics_rnn.txt
+│   │   └── rnn_digits_model.pth
+│   ├── comparaison_accuracy.png
+│   ├── comparaison_modeles.csv
+│   └── comparaison_modeles.txt
+├── src
+│   └── __init__.py
+├── compare_models.py
+├── main_mlp.py
+├── main_cnn.py
+├── main_rnn.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+└── project_structure.txt

@@ -1,0 +1,14 @@
+Résultats du modèle MLP - Breast Cancer Dataset
+================================================
+
+Accuracy sur test : 0.9386
+
+Rapport de classification :
+              precision    recall  f1-score   support
+
+       Malin       0.86      1.00      0.92        42
+       Bénin       1.00      0.90      0.95        72
+
+    accuracy                           0.94       114
+   macro avg       0.93      0.95      0.94       114
+weighted avg       0.95      0.94      0.94       114

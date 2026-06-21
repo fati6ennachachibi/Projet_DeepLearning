@@ -1,0 +1,4 @@
+Modèle,Dataset,Type de données,Accuracy
+MLP,Breast Cancer,Tabulaire,0.9386
+CNN,Digits,Images 2D,0.9917
+RNN/LSTM,Digits,Séquences,0.9583

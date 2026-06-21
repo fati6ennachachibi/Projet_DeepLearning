@@ -1,0 +1,22 @@
+Résultats du modèle CNN - Digits Dataset
+========================================
+
+Accuracy sur test : 0.9917
+
+Rapport de classification :
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        36
+           1       0.92      1.00      0.96        36
+           2       1.00      1.00      1.00        35
+           3       1.00      1.00      1.00        37
+           4       1.00      1.00      1.00        36
+           5       1.00      1.00      1.00        37
+           6       1.00      1.00      1.00        36
+           7       1.00      1.00      1.00        36
+           8       1.00      0.91      0.96        35
+           9       1.00      1.00      1.00        36
+
+    accuracy                           0.99       360
+   macro avg       0.99      0.99      0.99       360
+weighted avg       0.99      0.99      0.99       360

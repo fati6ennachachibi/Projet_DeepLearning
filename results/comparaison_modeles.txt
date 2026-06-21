@@ -1,0 +1,12 @@
+Comparaison finale des modèles MLP, CNN et RNN/LSTM
+===================================================
+
+  Modèle       Dataset Type de données  Accuracy
+     MLP Breast Cancer       Tabulaire    0.9386
+     CNN        Digits       Images 2D    0.9917
+RNN/LSTM        Digits       Séquences    0.9583
+
+Meilleur modèle selon l'accuracy :
+Modèle : CNN
+Dataset : Digits
+Accuracy : 0.9917

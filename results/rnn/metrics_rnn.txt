@@ -1,0 +1,22 @@
+Résultats du modèle LSTM - Digits Dataset
+=========================================
+
+Accuracy sur test : 0.9583
+
+Rapport de classification :
+              precision    recall  f1-score   support
+
+           0       1.00      0.97      0.99        36
+           1       0.94      0.89      0.91        36
+           2       0.95      1.00      0.97        35
+           3       0.97      0.97      0.97        37
+           4       0.97      1.00      0.99        36
+           5       0.92      0.97      0.95        37
+           6       1.00      0.92      0.96        36
+           7       0.97      1.00      0.99        36
+           8       0.94      0.86      0.90        35
+           9       0.92      1.00      0.96        36
+
+    accuracy                           0.96       360
+   macro avg       0.96      0.96      0.96       360
+weighted avg       0.96      0.96      0.96       360
